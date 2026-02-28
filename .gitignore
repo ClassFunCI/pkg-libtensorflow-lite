@@ -1,0 +1,6 @@
+/src
+/pkg
+/libtensorflow-lite
+*.zst
+*.gz
+*.zip

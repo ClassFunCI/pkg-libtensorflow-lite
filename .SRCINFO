@@ -1,0 +1,19 @@
+pkgbase = libtensorflow-lite
+	pkgdesc = TensorFlow Lite shared library with GPU, XNNPACK and RUY support
+	pkgver = 2.20.0
+	pkgrel = 1
+	url = https://github.com/tensorflow/tensorflow
+	arch = aarch64
+	license = Apache-2.0
+	makedepends = cmake
+	makedepends = git
+	makedepends = opencl-headers
+	makedepends = python
+	depends = gcc-libs
+	depends = abseil-cpp-20250127
+	source = libtensorflow-lite::git+https://github.com/tensorflow/tensorflow.git#tag=v2.20.0
+	source = tensorflowlite_c.pc
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = libtensorflow-lite

@@ -1,0 +1,10 @@
+prefix=/usr
+libdir=${prefix}/lib
+includedir=${prefix}/include
+vendorincludedir=${libdir}/libtensorflow-lite/include
+
+Name: TensorFlow Lite C
+Description: TensorFlow Lite C API shared library
+Version: 2.20.0
+Libs: -L${libdir} -ltensorflow-lite
+Cflags: -I${vendorincludedir} -I${includedir}
